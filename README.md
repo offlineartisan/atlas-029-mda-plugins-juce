@@ -1,10 +1,16 @@
 # atlas-029-mda-plugins-juce
 
-JUCE ports of the classic MDA audio plug-in collection
+**Vintage strip** · Compress, limit and gate a stereo track.
+
+![Atlas 029 Vintage strip CLAP editor with Input, Speed, Colour and Blend controls](docs/screenshot.png)
+
+[More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [hollance/mda-plugins-juce](https://github.com/hollance/mda-plugins-juce) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — JUCE ports of the classic MDA audio plug-in collection
 
 ## Download (Linux & macOS CLAP)
 
