@@ -1,6 +1,6 @@
 [package]
 name = "atlas-029-mda-plugins-juce"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "JUCE ports of the classic MDA audio plug-in collection"
